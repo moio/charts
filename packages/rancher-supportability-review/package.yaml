@@ -1,8 +1,0 @@
-url: local
-version: 107.0.3+up0.1.5
-additionalCharts:
-  - workingDir: charts-crd
-    crdOptions:
-      templateDirectory: crd-template
-      crdDirectory: templates
-      addCRDValidationToMainChart: true
